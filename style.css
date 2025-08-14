@@ -1,0 +1,62 @@
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f0f4f8;
+      color: #333;
+    }
+
+    header {
+      background-color: #0077cc;
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    section {
+      padding: 2rem;
+    }
+
+    /* FLEXBOX - Servicios */
+    .servicios {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+
+    .servicio {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      max-width: 300px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .servicio img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .servicio h3 {
+      margin: 1rem 0 0.5rem;
+    }
+
+    .servicio p {
+      padding: 0 1rem 1rem;
+    }
+
+
+
+    footer {
+      text-align: left;
+      padding: 1rem;
+      background-color: #0077cc;
+      color: white;
+    }
